@@ -1,11 +1,9 @@
-Site básico feito em HTML, CSS e JavaScript com códigos aprendidos em aula, matéria Introdução a desenvolvimento web.
+# Avaliação de desenvolvimento web
 
-Usuário: usuario@exemplo.com
+**Contexto acadêmico.** Exercício de Introdução ao Desenvolvimento Web realizado com HTML, CSS e JavaScript.
 
-Senha: senha123
+O projeto reúne páginas e formulários do exercício. Use dados fictícios ao testar os campos.
 
-No campo do telefone é necessário colocar 11 caractéres.
+## Demonstração
 
-*Não há uso de banco de dados e nem API para armazenamento de dados*
-
-Vercel: https://prova-idw.vercel.app/
+[Abra a demonstração hospedada](https://prova-idw.vercel.app).
